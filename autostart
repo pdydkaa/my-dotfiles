@@ -1,0 +1,12 @@
+# Sets borders
+berryc border_width 5
+berryc inner_border_width 5
+berryc focus_color 0xb1bebd
+berryc unfocus_color 0xb1bebd
+berryc inner_focus_color 0x7b8584
+berryc inner_unfocus_color 0x9fabaa
+berryc title_height 0
+
+# Sets gaps
+berryc window_gap 0
+
