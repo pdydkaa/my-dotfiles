@@ -1,0 +1,10 @@
+"amixer -q sset Master 0%"
+   F1
+"amixer -q sset Master 5%-"
+   F2
+"amixer -q sset Master +5%"
+   F3
+"brightnessctl s 5%-"
+   F5
+"brightnessctl s +5%"
+   F6
