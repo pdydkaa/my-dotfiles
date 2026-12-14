@@ -1,0 +1,90 @@
+* {
+    /* Color Palette */
+    bg:      #f1eef7;
+    fg:      #9d95ac;
+    accent:  #dcd7e4;
+    select:  #dcd7e4;
+
+    background-color:   transparent;
+    text-color:         @fg;
+    font:               "Times New Roman Mono 10.8";
+}
+
+configuration {
+    modes:             "drun,run";
+    modi:              "drun,run";
+    display-drun:      "  Applications";
+    display-run:       "  Run Commands";
+    sidebar-mode:      true;
+}
+
+window {
+    border:             0px;
+    border-color:       #b2abbf;
+    background-color:   @bg;
+    width:              480px;
+    padding:            0px;
+}
+
+mainbox {
+    border:             5px;
+    border-color:       #c7c1d1;
+    padding:            12px;
+    children:           [ inputbar, listview, sidebar ];
+}
+
+inputbar {
+    margin:             0 0 12px 0;
+    children:           [ prompt, entry ];
+}
+
+prompt {
+    padding:            0 8px 0 0;
+    text-color:         @fg;
+}
+
+listview {
+    spacing:            6px;
+    padding:            2px 0;
+    lines:              6;
+}
+
+element {
+    padding:            3px 10px;
+    margin:             2px 0;
+    background-color:   transparent;
+}
+
+element selected {
+    background-color:   @select;
+}
+
+element-icon {
+    margin:             0 10px 0 0;
+    size:               28px;
+}
+
+element-text {
+    text-color:         @fg;
+}
+
+element selected element-text {
+    text-color:         @fg;
+}
+
+sidebar {
+    background-color:   @accent;
+    padding:            4px;
+    border-radius:      0px;
+}
+
+sidebar mode {
+    padding:            4px 10px;
+    text-color:         @fg;
+    border-radius:      0px;
+}
+
+sidebar mode selected {
+    background-color:   @select;
+    border-radius:      0px;
+}
