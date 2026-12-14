@@ -1,0 +1,37 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+// theme selection; 0 for light, 1 for dark
+#define THEME_MODE 0
+
+#define HEX_CHARCOAL 0xFF9d95ac
+#define HEX_WHITE 0xFFF1EEF7
+#define HEX_OFF_WHITE 0xFFEEEEEE
+#define HEX_LIGHT_GRY 0xFFCCCCCC
+#define HEX_RED 0xFFFF0000
+#define HEX_DARK_GRY 0xFF444444
+
+#if THEME_MODE == 1
+#define COLOR_BG HEX_CHARCOAL
+#define COLOR_DIAL HEX_WHITE
+#define COLOR_HOUR HEX_WHITE
+#define COLOR_MIN HEX_WHITE
+#define COLOR_SEC HEX_WHITE
+#define COLOR_HUB HEX_WHITE
+#else
+#define COLOR_BG HEX_WHITE
+#define COLOR_DIAL HEX_CHARCOAL
+#define COLOR_HOUR HEX_CHARCOAL
+#define COLOR_MIN HEX_CHARCOAL
+#define COLOR_SEC HEX_CHARCOAL
+#define COLOR_HUB HEX_CHARCOAL
+#endif
+
+#define HAND_THICK_H 0.05
+#define HAND_THICK_M 0.035
+#define HAND_THICK_S 0.04
+#define HAND_LEN_H 0.55
+#define HAND_LEN_M 0.80
+#define HAND_LEN_S 0.80
+
+#endif
